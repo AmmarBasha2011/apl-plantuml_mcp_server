@@ -1,3 +1,5 @@
+Last updated: 2026-12-29
+
 # مكتبة plantuml_mcp_server للغة APL
 
 مكتبة plantuml_mcp_server للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `plantuml_mcp_server`.
